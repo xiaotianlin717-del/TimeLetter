@@ -1,0 +1,38 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> timeletter@0.1.1 test
+> node --test tests/*.test.mjs
+
+(node:104) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<project>/src/lib/letter-rules.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <project>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ calendar month addition clamps to the last day of the target month (1.638799ms)
+✔ calendar year addition clamps leap day in a non-leap year (0.243811ms)
+✔ calendar days advance across year boundaries (0.19926ms)
+✔ local date status changes at local midnight (0.345052ms)
+✔ invalid calendar dates are rejected rather than normalized (0.523895ms)
+✔ past and current dates cannot be saved as future opening dates (0.246099ms)
+✔ empty title or body is rejected (0.187764ms)
+✔ field length limits are checked (0.216825ms)
+✔ local calendar stays on the correct day around midnight (0.186569ms)
+✔ date-only parse uses local calendar instead of UTC (0.250451ms)
+✔ invalid dates never qualify as ready (0.129354ms)
+(node:105) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<project>/src/lib/local-drafts.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <project>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ empty store and incomplete drafts are supported (1.65761ms)
+✔ malformed JSON and malformed records are rejected (0.430449ms)
+✔ duplicate ids and oversized records are rejected (0.407788ms)
+✔ draft update preserves unrelated records and replaces matching ID (9.134989ms)
+✔ deletion removes only the selected draft (0.259853ms)
+✔ text with markup is retained as text, unrelated keys discarded (0.318207ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 220.774569

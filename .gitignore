@@ -32,6 +32,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
 
 # vercel
 .vercel
@@ -39,3 +40,20 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local backups and credentials
+*.log
+*.bak
+*.zip
+*.7z
+*.key
+*.pfx
+*.p12
+Thumbs.db
+/private-backups/
+/local-private-data/
+/test-results/
+/playwright-report/
+.venv/
+__pycache__/
+*.pyc

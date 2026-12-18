@@ -1,0 +1,14 @@
+PASS homepage HTTP 200 and screenshot
+PASS security response headers
+PASS required input validation
+PASS autosave and calendar shortcut
+PASS manual save and screenshot
+PASS close flush, reload and recovery
+PASS markup rendered as text
+PASS delete persists
+PASS all six drafts accessible
+PASS corrupt storage protected
+PASS responsive 360/390/768/1440 and mobile screenshot
+PASS UTC+8 midnight date boundary
+PASS no page exceptions or external HTTP requests
+PASS unknown route returns 404
